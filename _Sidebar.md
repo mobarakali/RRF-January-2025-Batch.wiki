@@ -1,0 +1,1 @@
+![](https://doallappliances.com.au/wp-content/uploads/2018/03/logo.png)
